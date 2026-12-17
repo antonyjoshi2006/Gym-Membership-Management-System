@@ -1,0 +1,9 @@
+membership_id,member_id,plan,status
+MS001,M001,Basic,Active
+MS002,M002,Standard,Active
+MS003,M003,Premium,Active
+MS004,M004,Annual,Cancelled
+MS005,M005,Basic,Active
+MS006,M006,Premium,Active
+MS007,M007,Standard,Active
+MS008,M008,Annual,Active
